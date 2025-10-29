@@ -403,6 +403,11 @@ jQuery(document).ready(function($) {
         } else {
             $numberPreview.hide();
         }
+
+        // Ensure fallback methods are hidden for emails and non-mobile inputs
+        if (isEmail || !isMobile) {
+            $form.find('.resend-otp-section').addClass('authyo-hidden').hide();
+        }
     });
 
     // Fetch country list on page load

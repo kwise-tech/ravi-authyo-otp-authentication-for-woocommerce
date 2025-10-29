@@ -400,7 +400,7 @@ jQuery(document).ready(function($) {
         $('#reg_email').trigger('input');
     });
 
-    // Show mobile preview
+    // Show mobile preview and enforce fallback visibility rules on input
     $('#reg_email').on('input', function() {
         var val = $(this).val().trim();
         var isEmail = validateEmail(val);
@@ -419,6 +419,11 @@ jQuery(document).ready(function($) {
             }
         } else {
             $numberPreview.hide();
+        }
+
+        // Ensure fallback methods are hidden for emails and non-mobile inputs
+        if (isEmail || !isMobile) {
+            $(this).closest('form').find('.resend-otp-section').addClass('authyo-hidden').hide();
         }
     });
 
