@@ -29,7 +29,8 @@ jQuery(document).ready(function($) {
         };
     }
     
-    var $form = $('#authyo-otp-auth-form');
+    // Match the actual generic auth form ID used in the template
+    var $form = $('#authyo-otp-authentication-for-woocommerce-form');
     var $email = $('#auth-email');
     var $numberPreview = $('#auth-number-preview');
     var $otpFields = $('.otp-fields');

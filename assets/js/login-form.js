@@ -29,7 +29,8 @@ jQuery(document).ready(function($) {
         };
     }
     
-    var $form = $('#authyo-otp-login-form');
+    // Match the actual login form ID used in the template
+    var $form = $('#authyo-otp-authentication-for-woocommerce-login-form');
     var $email = $('#login-email');
     var $countrySelect = $('#login-country-code');
     var $numberPreview = $('#login-number-preview');
